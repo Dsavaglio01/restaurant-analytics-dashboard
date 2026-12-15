@@ -89,14 +89,11 @@ con.commit()
 
 cur.execute("SELECT COUNT(*) FROM locations")
 location_count = cur.fetchone()
-print(location_count)
 
 cur.execute("SELECT COUNT(*) FROM orders")
 order_count = cur.fetchone()
-print(order_count)
 
 cur.execute("SELECT * FROM orders LIMIT 5")
 order_data = cur.fetchall()
-print(order_data)
 
 con.close()
